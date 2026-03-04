@@ -11,6 +11,7 @@ app.get("/", (req, res) => {
     res.json("Mi primer backend");
 });
 
+
 app.listen(port, () => {
     console.log(`Servidor escuchando en http://localhost:${port}`);
 });
